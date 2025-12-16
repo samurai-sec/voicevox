@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+.venv
+
+# 音声ファイル
+*.wav
+*.mp3
+*.ogg
+
+# 環境変数
+.env
+.env.local
+.env.*
+
+# クライアントコード（APIキーを含む可能性があるため）
+../voicevox_client.py
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
